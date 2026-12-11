@@ -1,0 +1,25 @@
+{
+  "ciclos": [
+    {
+      "id": "c0",
+      "numero": 0,
+      "arquivo": "ciclo0-tons.json",
+      "titulo": "Os 4 tons",
+      "ilha": { "nome": "Ilha dos Tons", "emoji": "🎵", "cor": "#FFB547" }
+    },
+    {
+      "id": "c1",
+      "numero": 1,
+      "arquivo": "ciclo1-cumprimentos.json",
+      "titulo": "Cumprimentos",
+      "ilha": { "nome": "Ilha do Olá", "emoji": "👋", "cor": "#7BD389" }
+    },
+    {
+      "id": "c2",
+      "numero": 2,
+      "arquivo": "ciclo2-numeros.json",
+      "titulo": "Números de 1 a 10",
+      "ilha": { "nome": "Ilha dos Números", "emoji": "🔢", "cor": "#7AB8F5" }
+    }
+  ]
+}
