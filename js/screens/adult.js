@@ -2,7 +2,7 @@
 
 import { h, render, topBar, toast } from '../ui.js';
 import { listCycles, loadCycle } from '../content.js';
-import { getProfiles, deleteProfile, resetProfile, currentStreak, track } from '../storage.js';
+import { getProfiles, deleteProfile, resetProfile, currentStreak, track, setUnlockAll } from '../storage.js';
 import { browserVoiceAvailable } from '../audio.js';
 
 let unlockedUntil = 0; // depois de responder a conta, fica aberto por 10 minutos
@@ -87,6 +87,13 @@ async function panel() {
       h('h3', {}, 'Dias de estudo'),
       h('p', {}, `${days.length} dia(s) no total · sequência atual: ${currentStreak(p)} dia(s)`),
       days.length ? h('p', { class: 'muted small' }, 'Últimos: ' + days.slice(-10).map(fmtDate).join(', ')) : null,
+      h('h3', {}, 'Modo de teste'),
+      h('label', { class: 'switch' },
+        h('input', {
+          type: 'checkbox', checked: !!p.unlockAll,
+          onchange: (e) => { setUnlockAll(p.id, e.target.checked); toast(e.target.checked ? 'Tudo liberado para teste' : 'Liberação de teste desligada'); },
+        }),
+        ' Liberar todas as ilhas, missões e provas (para o adulto testar)'),
       h('div', { class: 'row gap' },
         h('button', {
           class: 'btn warn',

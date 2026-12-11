@@ -124,6 +124,12 @@ export function isCyclePassed(profile, cycleId) {
   return !!(profile.cycles[cycleId] && profile.cycles[cycleId].passed);
 }
 
+// Ilha aberta? (a primeira sempre; as outras depois de passar na prova da anterior,
+// ou se um adulto liberou tudo para teste no painel)
+export function isCycleOpen(profile, cycles, index) {
+  return index === 0 || !!profile.unlockAll || isCyclePassed(profile, cycles[index - 1].id);
+}
+
 // ---------- Dias de estudo e sequência ----------
 export function markStudyDay(id) {
   updateProfile(id, (p) => {
@@ -143,4 +149,42 @@ export function currentStreak(profile) {
     d.setDate(d.getDate() - 1);
   }
   return streak;
+}
+
+// ---------- Missões ----------
+export const MISSIONS = ['ouvir', 'reconhecer', 'repetir', 'usar'];
+
+export function missionStars(profile, cycleId, mission) {
+  const cp = profile.cycles[cycleId];
+  return (cp && cp.missions && cp.missions[mission]) || 0;
+}
+
+export function isMissionOpen(profile, cycleId, mission) {
+  if (profile.unlockAll) return true;
+  const i = MISSIONS.indexOf(mission);
+  return i <= 0 || missionStars(profile, cycleId, MISSIONS[i - 1]) > 0;
+}
+
+// Registra o fim de uma missão: guarda o melhor resultado, soma estrelas e moedas,
+// e marca o dia de estudo. Devolve as moedas ganhas.
+export function finishMission(id, cycleId, mission, stars, bonus = 0) {
+  let coins = 0;
+  updateProfile(id, (p) => {
+    const cp = cycleProgress(p, cycleId);
+    cp.missions[mission] = Math.max(cp.missions[mission] || 0, stars);
+    p.stars += stars + bonus;
+    coins = stars + bonus;
+    p.coins += coins;
+    const t = todayStr();
+    if (!p.studyDays.includes(t)) p.studyDays.push(t);
+  });
+  return coins;
+}
+
+export function recordWrong(id, itemId) {
+  updateProfile(id, (p) => { p.wrong[itemId] = (p.wrong[itemId] || 0) + 1; });
+}
+
+export function setUnlockAll(id, value) {
+  updateProfile(id, (p) => { p.unlockAll = !!value; });
 }

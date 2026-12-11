@@ -1,0 +1,50 @@
+{
+  "id": "c1",
+  "titulo": "Cumprimentos",
+  "pinyinMaiores": false,
+  "itens": [
+    { "id": "c1-nihao", "hanzi": "你好", "pinyin": "nǐ hǎo", "silabas": ["nǐ", "hǎo"], "pt": "olá", "img": "😃" },
+    { "id": "c1-zaijian", "hanzi": "再见", "pinyin": "zàijiàn", "silabas": ["zài", "jiàn"], "pt": "tchau", "img": "👋" },
+    { "id": "c1-xiexie", "hanzi": "谢谢", "pinyin": "xièxie", "silabas": ["xiè", "xie"], "pt": "obrigado / obrigada", "img": "🙏" },
+    { "id": "c1-bukeqi", "hanzi": "不客气", "pinyin": "bú kèqi", "silabas": ["bú", "kè", "qi"], "pt": "de nada", "img": "🤗" },
+    { "id": "c1-wo", "hanzi": "我", "pinyin": "wǒ", "silabas": ["wǒ"], "pt": "eu", "img": "🙋" },
+    { "id": "c1-ni", "hanzi": "你", "pinyin": "nǐ", "silabas": ["nǐ"], "pt": "você", "img": "👉" },
+    { "id": "c1-laoshi", "hanzi": "老师", "pinyin": "lǎoshī", "silabas": ["lǎo", "shī"], "pt": "professor / professora", "img": "🧑‍🏫" },
+    { "id": "c1-zaoshanghao", "hanzi": "早上好", "pinyin": "zǎoshang hǎo", "silabas": ["zǎo", "shang", "hǎo"], "pt": "bom dia", "img": "🌅" },
+    { "id": "c1-duibuqi", "hanzi": "对不起", "pinyin": "duìbuqǐ", "silabas": ["duì", "bu", "qǐ"], "pt": "desculpa", "img": "😔" },
+    { "id": "c1-meiguanxi", "hanzi": "没关系", "pinyin": "méi guānxi", "silabas": ["méi", "guān", "xi"], "pt": "não tem problema", "img": "👌" },
+
+    { "id": "c1-nihaoma", "hanzi": "你好吗？", "pinyin": "Nǐ hǎo ma?", "silabas": ["nǐ", "hǎo", "ma"], "pt": "Tudo bem com você?", "img": "🤔", "frase": true },
+    { "id": "c1-wohenhao", "hanzi": "我很好，谢谢！", "pinyin": "Wǒ hěn hǎo, xièxie!", "silabas": ["wǒ", "hěn", "hǎo", "xiè", "xie"], "pt": "Estou muito bem, obrigado(a)!", "img": "😁", "frase": true },
+    { "id": "c1-laoshihao", "hanzi": "老师好！", "pinyin": "Lǎoshī hǎo!", "silabas": ["lǎo", "shī", "hǎo"], "pt": "Olá, professor(a)!", "img": "🏫", "frase": true }
+  ],
+  "missoes": {
+    "ouvir": {
+      "itens": ["c1-nihao", "c1-zaijian", "c1-xiexie", "c1-bukeqi", "c1-wo", "c1-ni", "c1-laoshi", "c1-zaoshanghao", "c1-duibuqi", "c1-meiguanxi", "c1-nihaoma", "c1-wohenhao", "c1-laoshihao"],
+      "ordemFixa": true
+    },
+    "reconhecer": {
+      "rodadas": 8,
+      "tipos": [
+        { "tipo": "imagem", "itens": ["c1-nihao", "c1-zaijian", "c1-xiexie", "c1-bukeqi", "c1-wo", "c1-ni", "c1-laoshi", "c1-zaoshanghao", "c1-duibuqi", "c1-meiguanxi", "c1-nihaoma", "c1-wohenhao", "c1-laoshihao"] }
+      ]
+    },
+    "repetir": {
+      "rodadas": 4,
+      "itens": ["c1-nihao", "c1-zaijian", "c1-xiexie", "c1-bukeqi", "c1-laoshi", "c1-zaoshanghao", "c1-duibuqi", "c1-meiguanxi", "c1-nihaoma", "c1-wohenhao", "c1-laoshihao"]
+    },
+    "usar": {
+      "rodadas": 4,
+      "dialogos": [
+        { "id": "d1", "contexto": "O Pandi está chegando. Responda para ele!", "pandi": "c1-nihao", "modo": "escolher", "opcoes": ["c1-nihao", "c1-zaijian", "c1-xiexie"], "correta": "c1-nihao" },
+        { "id": "d2", "contexto": "O Pandi agradeceu. O que você responde?", "pandi": "c1-xiexie", "modo": "escolher", "opcoes": ["c1-bukeqi", "c1-nihao", "c1-duibuqi"], "correta": "c1-bukeqi" },
+        { "id": "d3", "contexto": "O Pandi pediu desculpa. O que você responde?", "pandi": "c1-duibuqi", "modo": "escolher", "opcoes": ["c1-meiguanxi", "c1-xiexie", "c1-zaijian"], "correta": "c1-meiguanxi" },
+        { "id": "d4", "contexto": "O Pandi está indo embora. Responda para ele!", "pandi": "c1-zaijian", "modo": "escolher", "opcoes": ["c1-zaijian", "c1-nihao", "c1-bukeqi"], "correta": "c1-zaijian" },
+        { "id": "d5", "contexto": "O Pandi perguntou se está tudo bem. O que você responde?", "pandi": "c1-nihaoma", "modo": "escolher", "opcoes": ["c1-wohenhao", "c1-zaijian", "c1-laoshi"], "correta": "c1-wohenhao" },
+        { "id": "d6", "contexto": "A professora chegou na sala! O que você diz para ela?", "pandi": null, "modo": "escolher", "opcoes": ["c1-laoshihao", "c1-zaijian", "c1-meiguanxi"], "correta": "c1-laoshihao" },
+        { "id": "d7", "contexto": "É de manhã. O Pandi deu bom dia. Grave a sua resposta!", "pandi": "c1-zaoshanghao", "modo": "gravar", "modelo": "c1-zaoshanghao" },
+        { "id": "d8", "contexto": "O Pandi perguntou se está tudo bem. Grave a sua resposta!", "pandi": "c1-nihaoma", "modo": "gravar", "modelo": "c1-wohenhao" }
+      ]
+    }
+  }
+}

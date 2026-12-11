@@ -3,12 +3,11 @@
 import { h, render, instructionBar, toast } from '../ui.js';
 import { sfx, speakPt } from '../audio.js';
 import { listCycles } from '../content.js';
-import { getActiveProfile, isCyclePassed, currentStreak } from '../storage.js';
+import { getActiveProfile, isCyclePassed, isCycleOpen, currentStreak } from '../storage.js';
 import { instruction } from '../content.js';
 
 export function isUnlocked(profile, index) {
-  const cycles = listCycles();
-  return index === 0 || isCyclePassed(profile, cycles[index - 1].id);
+  return isCycleOpen(profile, listCycles(), index);
 }
 
 export function statusBar(profile) {

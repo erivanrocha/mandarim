@@ -5,5 +5,33 @@
   "novo-idade": "Quantos anos você tem? Toque no número.",
   "novo-avatar": "Escolha o seu bichinho!",
   "mapa": "Este é o mapa das ilhas. Toque numa ilha para jogar!",
-  "ilha-trancada": "Esta ilha ainda está trancada. Passe na prova da ilha anterior para abrir!"
+  "ilha-trancada": "Esta ilha ainda está trancada. Passe na prova da ilha anterior para abrir!",
+
+  "ilha": "Escolha uma missão. Comece pela número um!",
+  "missao-trancada": "Termine a missão anterior primeiro!",
+  "prova-trancada": "Complete as quatro missões para fazer a prova!",
+
+  "m-ouvir": "Escute e olhe a figura. Depois toque na seta.",
+  "m-reconhecer": "Escute e toque na figura certa.",
+  "m-reconhecer-tom": "Escute. A voz fica reta, sobe, desce e sobe, ou cai? Toque no desenho certo.",
+  "m-repetir": "Escute o Pandi. Depois toque no microfone e fale igualzinho!",
+  "m-usar": "O Pandi vai conversar com você. Escute e responda!",
+  "usar-escolher": "Toque nas respostas para ouvir. Depois toque em Responder.",
+  "usar-gravar": "Toque no microfone e responda. Depois escute o Pandi.",
+
+  "tom-1": "Primeiro tom: a voz fica reta e alta, como um avião voando.",
+  "tom-2": "Segundo tom: a voz sobe, como quando a gente pergunta: hein?",
+  "tom-3": "Terceiro tom: a voz desce e depois sobe, como um balanço.",
+  "tom-4": "Quarto tom: a voz cai rápido, como quando a gente diz: não!",
+
+  "gravando": "Fale agora! Toque de novo para parar.",
+  "comparar": "Escute o Pandi e escute você. Ficou parecido?",
+  "sem-microfone": "Fale bem alto e depois toque em Falei!",
+  "bonus": "Quer uma estrela bônus? Toque na estrela e fale para o Pandi ouvir.",
+  "bonus-ganhou": "Uau! O Pandi entendeu! Estrela bônus!",
+  "bonus-tente": "O Pandi não entendeu direitinho. Tudo bem, vamos continuar!",
+
+  "acertou": "Muito bem!",
+  "errou": "Quase! Escute de novo e tente outra vez.",
+  "fim-missao": "Parabéns! Missão completa!"
 }

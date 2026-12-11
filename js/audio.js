@@ -60,14 +60,40 @@ function speakWithBrowser(text, langCode, rate) {
     u.onend = () => finish(true);
     u.onerror = () => finish(false);
     // Segurança: alguns navegadores não disparam onend.
-    setTimeout(() => finish(true), 1500 + text.length * 400);
+    setTimeout(() => finish(true), 1200 + text.length * 110);
     window.speechSynthesis.speak(u);
   });
 }
 
+// Um único elemento de áudio, "destravado" no primeiro toque (exigência do iPhone).
+let sharedAudio = null;
+function audioEl() {
+  if (!sharedAudio) sharedAudio = new Audio();
+  return sharedAudio;
+}
+
+export function unlockAudioOnFirstTouch() {
+  const unlock = () => {
+    const a = audioEl();
+    a.muted = true;
+    a.src = 'data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU4LjI5LjEwMAAAAAAAAAAAAAAA//tQAAAAAAAAAAAAAAAAAAAAAAAASW5mbwAAAA8AAAACAAABIADAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA//////////////////////////////////////////////////////////////////8AAAAATGF2YzU4LjU0AAAAAAAAAAAAAAAAJAAAAAAAAAAAASDs90hvAAAAAAAAAAAAAAAAAAAA';
+    a.play().then(() => { a.pause(); a.muted = false; }).catch(() => { a.muted = false; });
+    if ('speechSynthesis' in window) {
+      const u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0;
+      window.speechSynthesis.speak(u);
+    }
+    audioCtx();
+    window.removeEventListener('pointerdown', unlock, true);
+  };
+  window.addEventListener('pointerdown', unlock, true);
+}
+
 function playFile(src) {
   return new Promise((resolve) => {
-    const a = new Audio(src);
+    const a = audioEl();
+    a.onended = null; a.onerror = null;
+    a.src = src;
     current = a;
     a.onended = () => resolve(true);
     a.onerror = () => resolve(false);

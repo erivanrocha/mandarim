@@ -1,0 +1,423 @@
+{
+ "id": "c2",
+ "titulo": "Números de 1 a 10",
+ "pinyinMaiores": true,
+ "itens": [
+  {
+   "id": "c2-1",
+   "hanzi": "一",
+   "pinyin": "yī",
+   "silabas": [
+    "yī"
+   ],
+   "pt": "um",
+   "numero": 1
+  },
+  {
+   "id": "c2-2",
+   "hanzi": "二",
+   "pinyin": "èr",
+   "silabas": [
+    "èr"
+   ],
+   "pt": "dois",
+   "numero": 2
+  },
+  {
+   "id": "c2-3",
+   "hanzi": "三",
+   "pinyin": "sān",
+   "silabas": [
+    "sān"
+   ],
+   "pt": "três",
+   "numero": 3
+  },
+  {
+   "id": "c2-4",
+   "hanzi": "四",
+   "pinyin": "sì",
+   "silabas": [
+    "sì"
+   ],
+   "pt": "quatro",
+   "numero": 4
+  },
+  {
+   "id": "c2-5",
+   "hanzi": "五",
+   "pinyin": "wǔ",
+   "silabas": [
+    "wǔ"
+   ],
+   "pt": "cinco",
+   "numero": 5
+  },
+  {
+   "id": "c2-6",
+   "hanzi": "六",
+   "pinyin": "liù",
+   "silabas": [
+    "liù"
+   ],
+   "pt": "seis",
+   "numero": 6
+  },
+  {
+   "id": "c2-7",
+   "hanzi": "七",
+   "pinyin": "qī",
+   "silabas": [
+    "qī"
+   ],
+   "pt": "sete",
+   "numero": 7
+  },
+  {
+   "id": "c2-8",
+   "hanzi": "八",
+   "pinyin": "bā",
+   "silabas": [
+    "bā"
+   ],
+   "pt": "oito",
+   "numero": 8
+  },
+  {
+   "id": "c2-9",
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "silabas": [
+    "jiǔ"
+   ],
+   "pt": "nove",
+   "numero": 9
+  },
+  {
+   "id": "c2-10",
+   "hanzi": "十",
+   "pinyin": "shí",
+   "silabas": [
+    "shí"
+   ],
+   "pt": "dez",
+   "numero": 10
+  },
+  {
+   "id": "c2-nijisui",
+   "hanzi": "你几岁？",
+   "pinyin": "Nǐ jǐ suì?",
+   "silabas": [
+    "nǐ",
+    "jǐ",
+    "suì"
+   ],
+   "pt": "Quantos anos você tem?",
+   "img": "🎂",
+   "frase": true
+  },
+  {
+   "id": "c2-sangepingguo",
+   "hanzi": "三个苹果",
+   "pinyin": "sān ge píngguǒ",
+   "silabas": [
+    "sān",
+    "ge",
+    "píng",
+    "guǒ"
+   ],
+   "pt": "três maçãs",
+   "numero": 3,
+   "frase": true
+  },
+  {
+   "id": "c2-wugepingguo",
+   "hanzi": "五个苹果",
+   "pinyin": "wǔ ge píngguǒ",
+   "silabas": [
+    "wǔ",
+    "ge",
+    "píng",
+    "guǒ"
+   ],
+   "pt": "cinco maçãs",
+   "numero": 5,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-4",
+   "hanzi": "我四岁。",
+   "pinyin": "Wǒ sì suì.",
+   "silabas": [
+    "wǒ",
+    "sì",
+    "suì"
+   ],
+   "pt": "Eu tenho quatro anos.",
+   "idade": 4,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-5",
+   "hanzi": "我五岁。",
+   "pinyin": "Wǒ wǔ suì.",
+   "silabas": [
+    "wǒ",
+    "wǔ",
+    "suì"
+   ],
+   "pt": "Eu tenho cinco anos.",
+   "idade": 5,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-6",
+   "hanzi": "我六岁。",
+   "pinyin": "Wǒ liù suì.",
+   "silabas": [
+    "wǒ",
+    "liù",
+    "suì"
+   ],
+   "pt": "Eu tenho seis anos.",
+   "idade": 6,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-7",
+   "hanzi": "我七岁。",
+   "pinyin": "Wǒ qī suì.",
+   "silabas": [
+    "wǒ",
+    "qī",
+    "suì"
+   ],
+   "pt": "Eu tenho sete anos.",
+   "idade": 7,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-8",
+   "hanzi": "我八岁。",
+   "pinyin": "Wǒ bā suì.",
+   "silabas": [
+    "wǒ",
+    "bā",
+    "suì"
+   ],
+   "pt": "Eu tenho oito anos.",
+   "idade": 8,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-9",
+   "hanzi": "我九岁。",
+   "pinyin": "Wǒ jiǔ suì.",
+   "silabas": [
+    "wǒ",
+    "jiǔ",
+    "suì"
+   ],
+   "pt": "Eu tenho nove anos.",
+   "idade": 9,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-10",
+   "hanzi": "我十岁。",
+   "pinyin": "Wǒ shí suì.",
+   "silabas": [
+    "wǒ",
+    "shí",
+    "suì"
+   ],
+   "pt": "Eu tenho dez anos.",
+   "idade": 10,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-11",
+   "hanzi": "我十一岁。",
+   "pinyin": "Wǒ shíyī suì.",
+   "silabas": [
+    "wǒ",
+    "shí",
+    "yī",
+    "suì"
+   ],
+   "pt": "Eu tenho onze anos.",
+   "idade": 11,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-12",
+   "hanzi": "我十二岁。",
+   "pinyin": "Wǒ shí'èr suì.",
+   "silabas": [
+    "wǒ",
+    "shí",
+    "èr",
+    "suì"
+   ],
+   "pt": "Eu tenho doze anos.",
+   "idade": 12,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-13",
+   "hanzi": "我十三岁。",
+   "pinyin": "Wǒ shísān suì.",
+   "silabas": [
+    "wǒ",
+    "shí",
+    "sān",
+    "suì"
+   ],
+   "pt": "Eu tenho treze anos.",
+   "idade": 13,
+   "frase": true
+  },
+  {
+   "id": "c2-idade-14",
+   "hanzi": "我十四岁。",
+   "pinyin": "Wǒ shísì suì.",
+   "silabas": [
+    "wǒ",
+    "shí",
+    "sì",
+    "suì"
+   ],
+   "pt": "Eu tenho quatorze anos.",
+   "idade": 14,
+   "frase": true
+  }
+ ],
+ "missoes": {
+  "ouvir": {
+   "itens": [
+    "c2-1",
+    "c2-2",
+    "c2-3",
+    "c2-4",
+    "c2-5",
+    "c2-6",
+    "c2-7",
+    "c2-8",
+    "c2-9",
+    "c2-10",
+    "c2-nijisui",
+    "c2-idade-7",
+    "c2-idade-10",
+    "c2-sangepingguo"
+   ],
+   "ordemFixa": true
+  },
+  "reconhecer": {
+   "rodadas": 8,
+   "tipos": [
+    {
+     "tipo": "imagem",
+     "itens": [
+      "c2-1",
+      "c2-2",
+      "c2-3",
+      "c2-4",
+      "c2-5",
+      "c2-6",
+      "c2-7",
+      "c2-8",
+      "c2-9",
+      "c2-10"
+     ]
+    }
+   ]
+  },
+  "repetir": {
+   "rodadas": 4,
+   "itens": [
+    "c2-1",
+    "c2-2",
+    "c2-3",
+    "c2-4",
+    "c2-5",
+    "c2-6",
+    "c2-7",
+    "c2-8",
+    "c2-9",
+    "c2-10",
+    "c2-nijisui",
+    "c2-idade-7",
+    "c2-idade-10",
+    "c2-sangepingguo"
+   ]
+  },
+  "usar": {
+   "rodadas": 4,
+   "dialogos": [
+    {
+     "id": "d1",
+     "contexto": "O Pandi perguntou a sua idade. Grave a sua resposta!",
+     "pandi": "c2-nijisui",
+     "modo": "gravar",
+     "modelo": "idade"
+    },
+    {
+     "id": "d2",
+     "contexto": "O Pandi quer maçãs. Quantas ele pediu? Toque na figura certa!",
+     "pandi": "c2-sangepingguo",
+     "modo": "escolher",
+     "opcoes": [
+      "c2-3",
+      "c2-5",
+      "c2-8"
+     ],
+     "correta": "c2-3"
+    },
+    {
+     "id": "d3",
+     "contexto": "O Pandi quer maçãs. Quantas ele pediu? Toque na figura certa!",
+     "pandi": "c2-wugepingguo",
+     "modo": "escolher",
+     "opcoes": [
+      "c2-5",
+      "c2-4",
+      "c2-9"
+     ],
+     "correta": "c2-5"
+    },
+    {
+     "id": "d4",
+     "contexto": "O Pandi contou quantos anos ele tem. Toque no bolo certo!",
+     "pandi": "c2-idade-7",
+     "modo": "escolher",
+     "opcoes": [
+      "c2-idade-7",
+      "c2-idade-10",
+      "c2-idade-4"
+     ],
+     "correta": "c2-idade-7"
+    },
+    {
+     "id": "d5",
+     "contexto": "O Pandi contou quantos anos o amigo dele tem. Toque no bolo certo!",
+     "pandi": "c2-idade-10",
+     "modo": "escolher",
+     "opcoes": [
+      "c2-idade-10",
+      "c2-idade-6",
+      "c2-idade-9"
+     ],
+     "correta": "c2-idade-10"
+    },
+    {
+     "id": "d6",
+     "contexto": "O Pandi vai perguntar a sua idade. Escute e toque no bolo com a sua idade!",
+     "pandi": "c2-nijisui",
+     "modo": "escolher",
+     "opcoes": "idade",
+     "correta": "idade"
+    }
+   ]
+  }
+ }
+}

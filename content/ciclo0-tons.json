@@ -1,0 +1,73 @@
+{
+  "id": "c0",
+  "titulo": "Os 4 tons",
+  "pinyinMaiores": false,
+  "itens": [
+    { "id": "c0-ma1", "hanzi": "妈", "pinyin": "mā", "silabas": ["mā"], "pt": "mãe", "img": "👩" },
+    { "id": "c0-ma2", "hanzi": "麻", "pinyin": "má", "silabas": ["má"], "pt": "cânhamo (planta)", "img": "🌿" },
+    { "id": "c0-ma3", "hanzi": "马", "pinyin": "mǎ", "silabas": ["mǎ"], "pt": "cavalo", "img": "🐴" },
+    { "id": "c0-ma4", "hanzi": "骂", "pinyin": "mà", "silabas": ["mà"], "pt": "dar bronca", "img": "😠" },
+
+    { "id": "c0-ba1", "hanzi": "八", "pinyin": "bā", "silabas": ["bā"], "pt": "oito", "img": "8️⃣" },
+    { "id": "c0-ba2", "hanzi": "拔", "pinyin": "bá", "silabas": ["bá"], "pt": "arrancar, puxar", "img": "🥕" },
+    { "id": "c0-ba3", "hanzi": "把", "pinyin": "bǎ", "silabas": ["bǎ"], "pt": "segurar", "img": "🤲" },
+    { "id": "c0-ba4", "hanzi": "爸", "pinyin": "bà", "silabas": ["bà"], "pt": "papai", "img": "👨" },
+
+    { "id": "c0-tang1", "hanzi": "汤", "pinyin": "tāng", "silabas": ["tāng"], "pt": "sopa", "img": "🍲" },
+    { "id": "c0-tang2", "hanzi": "糖", "pinyin": "táng", "silabas": ["táng"], "pt": "doce, açúcar", "img": "🍬" },
+    { "id": "c0-tang3", "hanzi": "躺", "pinyin": "tǎng", "silabas": ["tǎng"], "pt": "deitar", "img": "🛌" },
+    { "id": "c0-tang4", "hanzi": "烫", "pinyin": "tàng", "silabas": ["tàng"], "pt": "muito quente (que queima)", "img": "🔥" },
+
+    { "id": "c0-mao1", "hanzi": "猫", "pinyin": "māo", "silabas": ["māo"], "pt": "gato", "img": "🐱" },
+    { "id": "c0-shu1", "hanzi": "书", "pinyin": "shū", "silabas": ["shū"], "pt": "livro", "img": "📖" },
+    { "id": "c0-yu2", "hanzi": "鱼", "pinyin": "yú", "silabas": ["yú"], "pt": "peixe", "img": "🐟" },
+    { "id": "c0-xiong2", "hanzi": "熊", "pinyin": "xióng", "silabas": ["xióng"], "pt": "urso", "img": "🐻" },
+    { "id": "c0-gou3", "hanzi": "狗", "pinyin": "gǒu", "silabas": ["gǒu"], "pt": "cachorro", "img": "🐶" },
+    { "id": "c0-shu4", "hanzi": "树", "pinyin": "shù", "silabas": ["shù"], "pt": "árvore", "img": "🌳" },
+    { "id": "c0-dan4", "hanzi": "蛋", "pinyin": "dàn", "silabas": ["dàn"], "pt": "ovo", "img": "🥚" },
+
+    { "id": "c0-woyao-tang2", "hanzi": "我要糖。", "pinyin": "Wǒ yào táng.", "silabas": ["wǒ", "yào", "táng"], "pt": "Eu quero doce.", "img": "🍬", "frase": true },
+    { "id": "c0-woyao-tang1", "hanzi": "我要汤。", "pinyin": "Wǒ yào tāng.", "silabas": ["wǒ", "yào", "tāng"], "pt": "Eu quero sopa.", "img": "🍲", "frase": true },
+    { "id": "c0-woyao-shu1", "hanzi": "我要书。", "pinyin": "Wǒ yào shū.", "silabas": ["wǒ", "yào", "shū"], "pt": "Eu quero um livro.", "img": "📖", "frase": true },
+    { "id": "c0-woyao-ma3", "hanzi": "我要马。", "pinyin": "Wǒ yào mǎ.", "silabas": ["wǒ", "yào", "mǎ"], "pt": "Eu quero um cavalo.", "img": "🐴", "frase": true },
+    { "id": "c0-woyao-mao1", "hanzi": "我要猫。", "pinyin": "Wǒ yào māo.", "silabas": ["wǒ", "yào", "māo"], "pt": "Eu quero um gato.", "img": "🐱", "frase": true },
+    { "id": "c0-woyao-ba4", "hanzi": "我要爸爸。", "pinyin": "Wǒ yào bàba.", "silabas": ["wǒ", "yào", "bà", "ba"], "pt": "Eu quero o papai.", "img": "👨", "frase": true }
+  ],
+  "missoes": {
+    "ouvir": {
+      "introTons": [
+        { "tom": 1, "item": "c0-ma1", "instrucao": "tom-1" },
+        { "tom": 2, "item": "c0-ma2", "instrucao": "tom-2" },
+        { "tom": 3, "item": "c0-ma3", "instrucao": "tom-3" },
+        { "tom": 4, "item": "c0-ma4", "instrucao": "tom-4" }
+      ],
+      "itens": ["c0-ma1", "c0-ma3", "c0-ba1", "c0-ba4", "c0-tang1", "c0-tang2", "c0-mao1", "c0-yu2", "c0-gou3", "c0-shu4", "c0-shu1", "c0-dan4"]
+    },
+    "reconhecer": {
+      "rodadas": 8,
+      "tipos": [
+        { "tipo": "tom", "itens": ["c0-ma1", "c0-ma2", "c0-ma3", "c0-ma4", "c0-ba1", "c0-ba2", "c0-ba3", "c0-ba4", "c0-tang1", "c0-tang2", "c0-tang3", "c0-tang4"] },
+        {
+          "tipo": "imagem",
+          "itens": ["c0-ma1", "c0-ma3", "c0-ba1", "c0-ba4", "c0-tang1", "c0-tang2", "c0-mao1", "c0-shu1", "c0-yu2", "c0-xiong2", "c0-gou3", "c0-shu4", "c0-dan4"],
+          "pares": [["c0-ma1", "c0-ma3"], ["c0-ba1", "c0-ba4"], ["c0-tang1", "c0-tang2"], ["c0-shu1", "c0-shu4"]]
+        }
+      ]
+    },
+    "repetir": {
+      "rodadas": 4,
+      "itens": ["c0-ma1", "c0-ma2", "c0-ma3", "c0-ma4", "c0-mao1", "c0-yu2", "c0-gou3", "c0-shu4", "c0-tang1", "c0-tang2"]
+    },
+    "usar": {
+      "rodadas": 4,
+      "dialogos": [
+        { "id": "d1", "contexto": "O Pandi quer uma coisa. Escute e toque no que ele pediu!", "pandi": "c0-woyao-tang2", "modo": "escolher", "opcoes": ["c0-tang2", "c0-tang1"], "correta": "c0-tang2" },
+        { "id": "d2", "contexto": "O Pandi quer uma coisa. Escute e toque no que ele pediu!", "pandi": "c0-woyao-tang1", "modo": "escolher", "opcoes": ["c0-tang1", "c0-tang2"], "correta": "c0-tang1" },
+        { "id": "d3", "contexto": "O Pandi quer uma coisa. Escute e toque no que ele pediu!", "pandi": "c0-woyao-shu1", "modo": "escolher", "opcoes": ["c0-shu1", "c0-shu4"], "correta": "c0-shu1" },
+        { "id": "d4", "contexto": "O Pandi quer uma coisa. Escute e toque no que ele pediu!", "pandi": "c0-woyao-ma3", "modo": "escolher", "opcoes": ["c0-ma3", "c0-ma1"], "correta": "c0-ma3" },
+        { "id": "d5", "contexto": "O Pandi quer uma coisa. Escute e toque no que ele pediu!", "pandi": "c0-woyao-mao1", "modo": "escolher", "opcoes": ["c0-mao1", "c0-gou3", "c0-yu2"], "correta": "c0-mao1" },
+        { "id": "d6", "contexto": "O Pandi quer uma coisa. Escute e toque no que ele pediu!", "pandi": "c0-woyao-ba4", "modo": "escolher", "opcoes": ["c0-ba4", "c0-ba1", "c0-ma1"], "correta": "c0-ba4" }
+      ]
+    }
+  }
+}

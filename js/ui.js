@@ -108,3 +108,17 @@ export function shuffle(arr) {
 export function sample(arr, n) {
   return shuffle(arr).slice(0, n);
 }
+
+// ---------- Controle de tela ativa ----------
+// Cada troca de tela aumenta o contador; tarefas atrasadas (setTimeout, áudio)
+// conferem se a tela delas ainda é a atual antes de agir.
+let screenGen = 0;
+export function nextScreen() { screenGen++; }
+export function screenGuard() {
+  const g = screenGen;
+  return () => g === screenGen;
+}
+
+export function wait(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}

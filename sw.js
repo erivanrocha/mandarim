@@ -3,7 +3,7 @@
 // e, se não houver internet, usa a cópia guardada.
 // Arquivos de áudio usam a cópia guardada primeiro (não mudam).
 
-const CACHE = 'mandarim-v3';
+const CACHE = 'mandarim-v4';
 
 const SHELL = [
   './',
@@ -19,6 +19,13 @@ const SHELL = [
   './js/screens/profiles.js',
   './js/screens/map.js',
   './js/screens/adult.js',
+  './js/screens/island.js',
+  './js/screens/missions.js',
+  './js/lesson.js',
+  './js/voice.js',
+  './content/ciclo0-tons.json',
+  './content/ciclo1-cumprimentos.json',
+  './content/ciclo2-numeros.json',
   './content/ciclos.json',
   './content/instrucoes-pt.json',
   './img/icon.svg',
