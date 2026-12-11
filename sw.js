@@ -3,7 +3,7 @@
 // e, se não houver internet, usa a cópia guardada.
 // Arquivos de áudio usam a cópia guardada primeiro (não mudam).
 
-const CACHE = 'mandarim-v1';
+const CACHE = 'mandarim-v2';
 
 const SHELL = [
   './',
