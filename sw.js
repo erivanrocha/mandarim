@@ -3,7 +3,7 @@
 // e, se não houver internet, usa a cópia guardada.
 // Arquivos de áudio usam a cópia guardada primeiro (não mudam).
 
-const CACHE = 'mandarim-v2';
+const CACHE = 'mandarim-v3';
 
 const SHELL = [
   './',
@@ -59,8 +59,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // cache: 'no-cache' faz o navegador sempre conferir com o servidor se há versão nova
+  // (o GitHub Pages manda guardar os arquivos por 10 minutos, o que atrasava as atualizações).
   event.respondWith(
-    fetch(req)
+    fetch(url.href, { cache: 'no-cache', credentials: 'same-origin' })
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();
